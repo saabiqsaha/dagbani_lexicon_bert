@@ -1,0 +1,1 @@
+# dagbani_lexicon_bert
